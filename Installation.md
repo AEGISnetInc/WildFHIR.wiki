@@ -23,7 +23,7 @@ The current dependent software versions that support the AEGIS WildFHIR Communit
 Download the AEGIS WildFHIR Community Edition current release artifacts:
 
 * Server application WAR file - wildfhir_rest_server.war
-* Database script files (currently only supporting the MySQL RDBMS)
+* Database script files (currently only supporting the MySQL RDBMS) - mysql.zip
 
 ### Setup and Configuration
 
