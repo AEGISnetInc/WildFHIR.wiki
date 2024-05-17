@@ -29,6 +29,8 @@ When using the `mysql` command line interface, the following is an example of a 
 UPDATE wildfhirr4.code SET value = 'minimal' WHERE codeName = 'createResponsePayload';
 ```
 
+**_NOTE: Updates to the `code` table value(s) are immediately and dynamically registered with WildFHIR. There is no need to restart._**
+
 ### Code Table Entries
 
 The following table describes each `code` table row with each `codeName` possible `value'.
