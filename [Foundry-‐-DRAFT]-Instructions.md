@@ -10,4 +10,8 @@ To manually connect to the database when running on Docker Desktop, use the foll
 
 `docker run -it --rm --network <platform_network_name_from_yml_file> mysql/mysql-server -h mysql-server -U root`
 
-The default password is **password**.
+The default password is **password**.d
+
+**WAIT:** See Exec tab to run MySQL commands directly from that.
+mysql -u root 
+(no password)
