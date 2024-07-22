@@ -13,3 +13,5 @@ WildFHIR-R4-MySQL
 ## Default Runtime Settings
 "Default configuration environment variables ... "  
 - Where do we specify this?
+
+OR: Is it this? https://github.com/AEGISnetInc/WildFHIR/wiki/Configuration-Managment#code-table-entries
