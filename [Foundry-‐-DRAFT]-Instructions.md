@@ -15,3 +15,7 @@ The default password is **password**.d
 **WAIT:** See Exec tab to run MySQL commands directly from that.
 mysql -u root 
 (no password)
+
+NOTE: Need to run Docker compose ... (or use Docker desktop)
+ 
+docker compose up -d (in the compose.yml folder) ... will create a default compose project name without having to naming the project (provides a nonsensical name)...
