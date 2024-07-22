@@ -11,4 +11,5 @@ WildFHIR-R4-MySQL
 1500 MB minimum memory
 
 ## Default Runtime Settings
-(Parse/display the Dockerfile ??)
+"Default configuration environment variables ... "  
+- Where do we specify this?
