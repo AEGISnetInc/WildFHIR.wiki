@@ -11,4 +11,4 @@ WildFHIR-R4-MySQL
 1500 MB minimum memory
 
 ## Default Runtime Settings
-(Parse/display the docker.yml file ??)
+(Parse/display the Dockerfile ??)
