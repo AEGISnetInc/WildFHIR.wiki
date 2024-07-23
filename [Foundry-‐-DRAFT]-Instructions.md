@@ -2,7 +2,8 @@
 
 # Running WildFHIR CE with MySQL
 
-WildFHIR CE connects to a MySQL Server instance running in a separate container. Launching WildFHIR CE using the `docker compose up -d` command (from within the `docker` folder) ensures that WildFHIR CE connects to MySQL correctly.
+WildFHIR CE connects to a MySQL Server instance running in a separate container. 
+* Launching WildFHIR CE using the `docker compose up -d` command (from within the `docker` folder) ensures that WildFHIR CE connects to MySQL correctly.
 
 ## Manually Connecting to MySQL
 
