@@ -63,7 +63,11 @@ The `mysql.zip` archive contains the SQL script files that create and populate t
 | 5 | **conformance_insert.sql** | Inserts the placeholder rows for the WildFHIR CapablityStatement |
 | 5a | **WildFHIRBaseCapabilityStatement.xml** | WildFHIR base CapabilityStatement contents used to generate the actual CapabilityStatement via the $capability-reload operation |
 
-* **wildfhirr4_MySQL8_export.sql**
+Or, import the `wildfhirr4` database from the script **wildfhirr4_MySQL8_export.sql** which is an export of the database with all of the above steps completed.
+
+**IMPORTANT _the `wildfhiruser` user account must be manually created if importing from the export script file and then the `wildfhirr4` database assigned to the user._**
+
+After the `wildfhirr4` database has been created and setup using either of the previous steps, ALL database permissions must be granted to the `wildfhiruser` user account for the `wildfhirr4` database. This includes the "GRANT OPTION" needed for the creation of temporary tables used in the FHIR search logic.
 
 #### Red Hat Wildfly Java EE Full & Web Edition - version 20.0.1.Final
 
