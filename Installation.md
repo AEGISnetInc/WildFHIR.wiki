@@ -12,9 +12,32 @@ Please following the download links to obtain the dependent software for your pl
 
 The current dependent software versions that support the AEGIS WildFHIR Community Edition Test Server are:
 
-* Oracle Java JDK 11 - version 11.0.22
-* Oracle MySQL Community Edition - version 8.0.31+
-* Red Hat Wildfly Java EE Full & Web Edition - version 20.0.1.Final
+#### Oracle Java JDK 11 - version 11.0.22
+
+After installation of the Java JDK, set the following environment variables - JAVA_HOME values are examples and must be replaced with your actual installed location.
+
+| Environment Variable | Value (Windows) | Value (Linux) |
+| :------------------- | :-------------- | :------------ |
+| JAVA_HOME | C:\Program Files\Java\jdk-11.0.22 | /opt/java/jdk-11.0.22 |
+| JAVA_TOOL_OPTIONS | -Dfile.encoding=UTF8 | -Dfile.encoding=UTF8 |
+| PATH | %PATH%;%JAVA_HOME%\bin | $PATH:$JAVA_HOME/bin |
+
+#### Oracle MySQL Community Edition - version 8.0.31+
+
+Install the following MySQL components
+
+* MySQL Server
+* MySQL Workbench
+* Connector/J
+
+#### Red Hat Wildfly Java EE Full & Web Edition - version 20.0.1.Final
+
+Unzip the `wildfly-20.0.1.Final.zip` archive to an appropriate folder on your machine. For example,
+
+| OS   | Folder / Directory |
+| :--- | :----------------- |
+| Windows | C:\Apps\RedHat\wildfly-20.0.1.Final |
+| Linux | /opt/RedHat/wildfly-20.0.1.Final |
 
 ## AEGIS WildFHIR Server
 
@@ -27,4 +50,21 @@ Download the AEGIS WildFHIR Community Edition current release artifacts - https:
 
 ### Setup and Configuration
 
-TBD
+#### Oracle MySQL Community Edition - version 8.0.31+
+
+The `mysql.zip` archive contains the SQL script files that create and populate the `wildfhirr4` database. Execute the script files in the following sequence either from the MySQL Workbench or the `mysql` command line interface.
+
+| Seq  | Script File | Description |
+| :--- | :---------- | :---------- |
+| 1 | **wildfhirr4_DDL.sql** | Creates the database user `wildfhiruser`, tables and indexes |
+| 2 | **calcDistanceKm_function.sql** | Creates the calcDistanceKm function used by the Location `near` search parameter |
+| 3 | **calcDistanceMi_function.sql** | Creates the calcDistanceMi function used by the Location `near` search parameter |
+| 4 | **code_insert.sql** | Inserts all the dynamic configuration code setting values |
+| 5 | **conformance_insert.sql** | Inserts the placeholder rows for the WildFHIR CapablityStatement |
+| 5a | **WildFHIRBaseCapabilityStatement.xml** | WildFHIR base CapabilityStatement contents used to generate the actual CapabilityStatement via the $capability-reload operation |
+
+* **wildfhirr4_MySQL8_export.sql**
+
+#### Red Hat Wildfly Java EE Full & Web Edition - version 20.0.1.Final
+
+
