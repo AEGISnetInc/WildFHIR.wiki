@@ -163,24 +163,6 @@ and
 JAVA_OPTS="$JAVA_OPTS -Dlog4j2.formatMsgNoLookups=true"
 ```
 
-**standalone.conf** - Update and add the following Java options.
-
-Update:
-```
-   JAVA_OPTS="-Xms2048M -Xmx8192M -XX:MaxMetaspaceSize=1024M -XX:+UseCompressedOops -XX:-UseParallelGC -Djava.net.preferIPv4Stack=true"
-```
-
-Add:
-```
-# Set UTF8 character encoding
-JAVA_OPTS="$JAVA_OPTS -Dfile.encoding=UTF8"
-
-and
-
-# Set log4j2 CVE-2021-44228 mitigation
-JAVA_OPTS="$JAVA_OPTS -Dlog4j2.formatMsgNoLookups=true"
-```
-
 **Wildfly /standalone/configuration** - The Wildfly `standalone` container is used for the deployed WildFHIR CE application. The `standalone.xml` configuration file needs to be modified.
 
 **subsystem xmlns="urn:jboss:domain:datasources:6.0"** - Add the `wildfhirr4` datasource and MySQL driver configuration sections.
