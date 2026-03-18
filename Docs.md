@@ -1,3 +1,5 @@
+### WildFHIR Community Edition Documentation
+
 WildFHIR Community Edition is the core of our WildFHIR Enterprise Edition FHIR R4 (4.0.1) server, which is battle-tested against thousands of FHIR conformance testing sessions from [Touchstone](https://touchstone.com), anchor of our FHIR testing ecosystem.
 
 The current release (0.6.0) is a "core" FHIR 4.0.1 server with the following enhancements:
@@ -10,3 +12,8 @@ The current release (0.6.0) is a "core" FHIR 4.0.1 server with the following enh
 As our community continues to grow, we look forward to WildFHIR rapidly evolving.
 
 Stay tuned; more to come!
+
+### Installation Instructions
+
+- Current Release v0.6.0 (TBD)
+- Release v0.5.x [[Installation]]
