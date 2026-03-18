@@ -3,7 +3,7 @@
   <li>[[Configuration-Managment]]</li>
   <li>[[Docs]]</li>
   <li>[[Getting-Help]]</li>
-  <li>[HL7 Foundry - WildFHIR CE](https://foundry.hl7.org/products/3ffe9658-2849-417c-80d6-2ba3661f553f)</li>
+  <li><a href="https://foundry.hl7.org/products/3ffe9658-2849-417c-80d6-2ba3661f553f">HL7 Foundry - WildFHIR CE</a></li>
   <li>[[Installation]]</li>
   <li>[[Saved Docs]]
     <ul>
