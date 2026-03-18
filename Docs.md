@@ -1,7 +1,12 @@
 WildFHIR Community Edition is the core of our WildFHIR Enterprise Edition FHIR R4 (4.0.1) server, which is battle-tested against thousands of FHIR conformance testing sessions from [Touchstone](https://touchstone.com), anchor of our FHIR testing ecosystem.
 
-This initial release (0.1.0) is just a starting point: a "core" FHIR 4.0.1 server. Release 0.2.0 will add connections to validation services, with additional releases planned to add a basic UI. 
+The current release (0.6.0) is a "core" FHIR 4.0.1 server with the following enhancements:
 
-As our community forms, we look forward to WildFHIR rapidly evolving.
+- Software dependency updates: Java 21, Wildfly 38, MySQL 8.0.x (latest)
+- Addition of the WildFHIR CE Client web application
+- FHIR extended operations for $validate, $everything (Patient)
+- FHIR custom operations for $convert (JSON <-> XML), $fhirpath-evaluate
+
+As our community continues to grow, we look forward to WildFHIR rapidly evolving.
 
 Stay tuned; more to come!
