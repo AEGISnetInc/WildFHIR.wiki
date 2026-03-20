@@ -15,5 +15,5 @@ Stay tuned; more to come!
 
 ### Installation Instructions
 
-- Current Release v0.6.0 (TBD)
-- Release v0.5.x [[Installation]]
+- Current Release v0.6.0 [[Installation v0.6.0]]
+- Release v0.5.x [[Installation v0.5.x]]
