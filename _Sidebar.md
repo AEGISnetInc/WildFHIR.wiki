@@ -3,8 +3,8 @@
   <li>[[Configuration-Managment]]</li>
   <li>[[Docs]]
     <ul>
-      <li>Installation v0.6.0 (TBD)</li>
-      <li>[[Installation]] v0.5.x</li>
+      <li>[[Installation v0.6.0]]</li>
+      <li>[[Installation v0.5.x]]</li>
     </ul>
   </li>
   <li>[[Getting-Help]]</li>
